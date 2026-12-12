@@ -3,7 +3,7 @@
 
 package:
   name: r-operator.tools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ef811a3b42820026361cf13ba47031281205f0dff6c2ec7fadb61cd2dd91bec9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
